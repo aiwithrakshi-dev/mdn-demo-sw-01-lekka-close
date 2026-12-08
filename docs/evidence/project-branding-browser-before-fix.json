@@ -1,0 +1,105 @@
+{
+  "scope": "Requested attribution only, not full original production acceptance",
+  "cases": [
+    {
+      "family": "public",
+      "route": "/",
+      "width": 360,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "link": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 360,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "link": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 768,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "link": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 768,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "link": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 1280,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "link": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 1280,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "link": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 1920,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "link": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 1920,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "link": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    }
+  ],
+  "passed": 8,
+  "expected": 56,
+  "pageErrors": [],
+  "blockedBusinessWrites": [
+    {
+      "method": "POST",
+      "path": "/__manus__/logs"
+    }
+  ],
+  "scopedAxe": [],
+  "demoSignIns": 3,
+  "financialMutations": 0
+}

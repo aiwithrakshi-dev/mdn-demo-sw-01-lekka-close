@@ -1,0 +1,576 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.920
+Meet Lekka Close, a month-end workspace for
+accounting
+
+2
+00:00:03.940 --> 00:00:07.660
+practices. This tour uses fictional demo records
+and
+
+3
+00:00:07.720 --> 00:00:10.440
+real app screens. It prepares drafts for
+professional
+
+4
+00:00:10.500 --> 00:00:13.400
+review, never files returns, and sends no real
+
+5
+00:00:13.440 --> 00:00:14.140
+client messages.
+
+6
+00:00:15.767 --> 00:00:18.387
+The sign-in page offers demo accounts for
+partners,
+
+7
+00:00:18.547 --> 00:00:22.607
+managers, associates, clients, and
+administrators. Choose a role
+
+8
+00:00:22.647 --> 00:00:25.067
+to fill the demo credentials. Each role has
+
+9
+00:00:25.107 --> 00:00:26.707
+its own workspace and permissions.
+
+10
+00:00:28.633 --> 00:00:31.093
+New firms begin with their practice name,
+contact
+
+11
+00:00:31.133 --> 00:00:34.413
+details, and password. Account creation leads
+into guided
+
+12
+00:00:34.473 --> 00:00:37.093
+setup. We are showing the form, not creating
+
+13
+00:00:37.133 --> 00:00:38.373
+another firm during this recording.
+
+14
+00:00:40.133 --> 00:00:43.053
+Password recovery starts with the account email.
+Demo
+
+15
+00:00:43.093 --> 00:00:45.813
+recovery and invitation links are labeled as
+simulated
+
+16
+00:00:45.893 --> 00:00:49.353
+email. No reset request or private recovery
+token
+
+17
+00:00:49.413 --> 00:00:50.573
+is created on camera.
+
+18
+00:00:52.300 --> 00:00:55.660
+The dashboard brings client progress, upcoming
+dates, exceptions,
+
+19
+00:00:55.860 --> 00:00:58.640
+and credit at risk together. Change the working
+
+20
+00:00:58.700 --> 00:01:00.980
+month to update the practice view. Partners see
+
+21
+00:01:01.020 --> 00:01:03.760
+the practice, associates work with their
+assigned clients.
+
+22
+00:01:05.567 --> 00:01:09.407
+The client portfolio shows businesses, filing
+frequency, responsibilities,
+
+23
+00:01:09.567 --> 00:01:12.667
+and monthly status. Search for Annapoorna to
+narrow
+
+24
+00:01:12.687 --> 00:01:14.667
+the list, then use the client or period
+
+25
+00:01:14.727 --> 00:01:15.747
+links to inspect its work.
+
+26
+00:01:17.433 --> 00:01:20.253
+A client's page keeps business details and
+monthly
+
+27
+00:01:20.313 --> 00:01:23.053
+workspaces together. Choose a period to continue
+the
+
+28
+00:01:23.093 --> 00:01:26.153
+close. This view separates one business's work
+from
+
+29
+00:01:26.213 --> 00:01:27.253
+the rest of the portfolio.
+
+30
+00:01:29.000 --> 00:01:31.620
+The monthly checklist makes document and review
+tasks
+
+31
+00:01:31.700 --> 00:01:35.100
+visible beside the status rail. Preparation,
+review, and
+
+32
+00:01:35.160 --> 00:01:38.480
+partner approval are separate responsibilities.
+We leave checklist
+
+33
+00:01:38.520 --> 00:01:40.460
+decisions and period status unchanged.
+
+34
+00:01:42.267 --> 00:01:45.247
+Period documents show the source files, types,
+row
+
+35
+00:01:45.307 --> 00:01:48.067
+counts, and recorded status for this month.
+Seeded
+
+36
+00:01:48.127 --> 00:01:50.827
+demo files are examples, not proof that an
+
+37
+00:01:50.887 --> 00:01:52.027
+import ran during this tour.
+
+38
+00:01:53.800 --> 00:01:55.900
+Imports let the team choose a client and
+
+39
+00:01:55.960 --> 00:01:59.160
+document type, then select a source file. Sample
+
+40
+00:01:59.200 --> 00:02:01.860
+downloads and import history are alongside the
+upload
+
+41
+00:02:01.900 --> 00:02:04.820
+controls. We do not upload or change source
+
+42
+00:02:04.860 --> 00:02:05.520
+records here.
+
+43
+00:02:07.400 --> 00:02:12.480
+Reconciliation compares purchases with GSTR-2B.
+Select exact matches,
+
+44
+00:02:12.960 --> 00:02:15.920
+then differences to focus the table. Search for
+
+45
+00:02:15.960 --> 00:02:19.280
+Malnad to find supplier invoices. Selecting a
+row
+
+46
+00:02:19.340 --> 00:02:22.900
+reveals review actions. No acceptance or
+reconciliation run
+
+47
+00:02:22.960 --> 00:02:23.500
+is submitted.
+
+48
+00:02:25.367 --> 00:02:29.087
+Bank review shows statement narrations, debits,
+credits, and
+
+49
+00:02:29.127 --> 00:02:32.647
+ledger categories. Select unexplained entries to
+focus the
+
+50
+00:02:32.687 --> 00:02:36.307
+review. Ledger changes are real financial
+actions, so
+
+51
+00:02:36.347 --> 00:02:37.987
+this recording leaves them unchanged.
+
+52
+00:02:39.833 --> 00:02:42.473
+Bank rules map narration patterns to ledger
+categories.
+
+53
+00:02:43.153 --> 00:02:44.813
+Open the rule form to see the pattern
+
+54
+00:02:44.913 --> 00:02:47.753
+and ledger fields. Creating and applying a rule
+
+55
+00:02:47.813 --> 00:02:50.773
+changes matching entries. We close the form
+without
+
+56
+00:02:50.833 --> 00:02:51.113
+saving.
+
+57
+00:02:53.033 --> 00:02:55.713
+The sales tab groups recorded outward supplies
+and
+
+58
+00:02:55.733 --> 00:02:59.273
+their explicit tax amounts. These deterministic
+summaries come
+
+59
+00:02:59.313 --> 00:03:02.933
+from source records, not generated financial
+numbers. They
+
+60
+00:03:02.973 --> 00:03:04.913
+do not complete the entire tax return.
+
+61
+00:03:06.833 --> 00:03:09.153
+The worksheet is a draft illustration for
+professional
+
+62
+00:03:09.213 --> 00:03:13.393
+review, not a complete or filed GSTR-3B. Open
+
+63
+00:03:13.433 --> 00:03:15.473
+a figure to inspect its linked source records.
+
+64
+00:03:16.073 --> 00:03:18.653
+A qualified professional must verify the tax
+treatment
+
+65
+00:03:20.133 --> 00:03:22.953
+The review queue brings exceptions and
+resolution notes
+
+66
+00:03:22.993 --> 00:03:26.013
+together. Select another item to inspect its
+reference
+
+67
+00:03:26.073 --> 00:03:29.773
+and responsibility. Resolution and approval
+remain human decisions.
+
+68
+00:03:29.953 --> 00:03:32.053
+We do not resolve any exception on camera.
+
+69
+00:03:33.967 --> 00:03:37.827
+Queries track the question, client, language,
+channel, and
+
+70
+00:03:37.887 --> 00:03:39.987
+answer. Open a new draft to see its
+
+71
+00:03:40.067 --> 00:03:43.047
+language and message controls. WhatsApp and
+email delivery
+
+72
+00:03:43.087 --> 00:03:45.287
+inside this demo are simulated. No message is
+
+73
+00:03:45.347 --> 00:03:45.607
+sent.
+
+74
+00:03:47.600 --> 00:03:50.120
+The client portal is a separate
+business-specific view.
+
+75
+00:03:50.560 --> 00:03:52.740
+It shows the client's own requests and shared
+
+76
+00:03:52.780 --> 00:03:55.880
+documents rather than the firm's full portfolio.
+Role
+
+77
+00:03:55.940 --> 00:03:57.900
+changes for this tour happen outside the
+recorded
+
+78
+00:03:57.960 --> 00:03:58.220
+scenes.
+
+79
+00:04:00.100 --> 00:04:02.920
+Requests keep the accounting team's questions
+and response
+
+80
+00:04:02.940 --> 00:04:05.400
+status together. A valid request link opens its
+
+81
+00:04:05.440 --> 00:04:08.180
+reply and attachment form. Private response
+links are
+
+82
+00:04:08.220 --> 00:04:10.540
+not opened or exposed in this public
+walkthrough.
+
+83
+00:04:12.367 --> 00:04:14.147
+Clients can choose a document type and share
+
+84
+00:04:14.187 --> 00:04:16.507
+a file with their accounting team. Previously
+shared
+
+85
+00:04:16.527 --> 00:04:19.187
+documents remain listed below. We show these
+controls
+
+86
+00:04:19.207 --> 00:04:21.227
+without uploading or changing a document.
+
+87
+00:04:23.067 --> 00:04:25.347
+The calendar offers month and list views of
+
+88
+00:04:25.407 --> 00:04:27.687
+configured compliance dates. Switch to the list
+for
+
+89
+00:04:27.747 --> 00:04:30.947
+a readable schedule. Defaults are editable.
+Always check
+
+90
+00:04:31.007 --> 00:04:33.287
+current GST notifications and portal extensions.
+
+91
+00:04:35.233 --> 00:04:38.433
+Reports summarize client progress, credit at
+risk, and
+
+92
+00:04:38.473 --> 00:04:41.073
+the monthly close. Export controls are available
+for
+
+93
+00:04:41.133 --> 00:04:44.273
+follow-up review. These reports describe the
+sample workspace,
+
+94
+00:04:44.513 --> 00:04:46.593
+not verified live client financial statements.
+
+95
+00:04:48.433 --> 00:04:52.533
+Activity keeps recorded people, actions,
+clients, and timestamps
+
+96
+00:04:52.573 --> 00:04:54.793
+together. Search the history to follow the work.
+
+97
+00:04:55.313 --> 00:04:58.333
+Seeded demo activity remains labeled as
+illustrative history,
+
+98
+00:04:58.753 --> 00:05:00.313
+not an action performed by this video.
+
+99
+00:05:02.133 --> 00:05:04.133
+Firm settings hold the practice name and city.
+
+100
+00:05:04.613 --> 00:05:07.353
+Server-side roles control who may save changes.
+This
+
+101
+00:05:07.393 --> 00:05:09.973
+tour explains the controls without altering the
+firm's
+
+102
+00:05:10.053 --> 00:05:11.273
+identity or configuration.
+
+103
+00:05:13.100 --> 00:05:17.080
+Compliance defaults expose amount and percentage
+tolerances, invoice
+
+104
+00:05:17.140 --> 00:05:20.740
+date windows, reminders, and monthly due dates.
+These
+
+105
+00:05:20.760 --> 00:05:24.200
+are configurable practice defaults, not
+hard-coded tax advice.
+
+106
+00:05:24.960 --> 00:05:26.700
+We leave every value unchanged.
+
+107
+00:05:28.933 --> 00:05:31.813
+Team settings list members and roles. Open the
+
+108
+00:05:31.833 --> 00:05:34.613
+invitation form to inspect name, email, and role
+
+109
+00:05:34.673 --> 00:05:38.333
+choices. Preparers cannot review their own work.
+Partners
+
+110
+00:05:38.373 --> 00:05:41.493
+retain final approval. No invitation is created.
+
+111
+00:05:43.433 --> 00:05:46.413
+Your account shows identity, workspace role, and
+password
+
+112
+00:05:46.453 --> 00:05:50.233
+recovery. Workspace data settings explain the
+destructive demo
+
+113
+00:05:50.293 --> 00:05:53.333
+reset safeguard. We show the warning only. The
+
+114
+00:05:53.373 --> 00:05:55.553
+demo workspace is never reset during recording.
+
+115
+00:05:57.467 --> 00:06:00.247
+The living design system shows the palette,
+typography,
+
+116
+00:06:00.647 --> 00:06:03.947
+controls, and motion examples. Switch themes to
+inspect
+
+117
+00:06:03.987 --> 00:06:06.967
+the dark treatment. The same product-wide
+provider watermark
+
+118
+00:06:07.007 --> 00:06:08.447
+remains visible in both themes.
+
+119
+00:06:10.500 --> 00:06:13.300
+Administrators have a separate organization and
+user console.
+
+120
+00:06:14.020 --> 00:06:16.360
+Unrelated private identities are hidden from
+this recording.
+
+121
+00:06:17.080 --> 00:06:19.540
+System job examples and message delivery are
+simulated,
+
+122
+00:06:19.960 --> 00:06:21.620
+not evidence of executed automation.
+
+123
+00:06:23.567 --> 00:06:26.847
+Designed and developed by My Design Nexus. Visit
+
+124
+00:06:26.927 --> 00:06:32.427
+mydesignnexus.in. Contact us on WhatsApp at +91
+8861
+
+125
+00:06:32.947 --> 00:06:36.827
+241 984. The contact link opens WhatsApp. It
+
+126
+00:06:36.887 --> 00:06:38.147
+never sends a message automatically.

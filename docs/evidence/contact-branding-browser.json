@@ -1,0 +1,721 @@
+{
+  "scope": "Requested attribution only, not full original production acceptance",
+  "cases": [
+    {
+      "family": "public",
+      "route": "/",
+      "width": 360,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 360,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 768,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 768,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 1280,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 1280,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 1920,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/",
+      "width": 1920,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "width": 360,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "width": 360,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "width": 768,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "width": 768,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "width": 1280,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "width": 1280,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "width": 1920,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "width": 1920,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "width": 360,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "width": 360,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "width": 768,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "width": 768,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "width": 1280,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "width": 1280,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "width": 1920,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "width": 1920,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "width": 360,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "width": 360,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "width": 768,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "width": 768,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "width": 1280,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "width": 1280,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "width": 1920,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "width": 1920,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "width": 360,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "width": 360,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "width": 768,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "width": 768,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "width": 1280,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "width": 1280,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "width": 1920,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "width": 1920,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "width": 360,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "width": 360,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "width": 768,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "width": 768,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "width": 1280,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "width": 1280,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "width": 1920,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "width": 1920,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "width": 360,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "width": 360,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "width": 768,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "width": 768,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "width": 1280,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "width": 1280,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "width": 1920,
+      "theme": "light",
+      "passed": true,
+      "contrast": {
+        "provider": 9.343974689818985,
+        "contact": 9.343974689818985,
+        "credit": 5.787471315678232
+      }
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "width": 1920,
+      "theme": "dark",
+      "passed": true,
+      "contrast": {
+        "provider": 8.217911367158374,
+        "contact": 8.217911367158374,
+        "credit": 8.201994852449122
+      }
+    }
+  ],
+  "passed": 56,
+  "expected": 56,
+  "pageErrors": [],
+  "blockedBusinessWrites": [],
+  "scopedAxe": [
+    {
+      "family": "public",
+      "route": "/",
+      "violations": []
+    },
+    {
+      "family": "public",
+      "route": "/login",
+      "violations": []
+    },
+    {
+      "family": "public",
+      "route": "/branding-check-not-found",
+      "violations": []
+    },
+    {
+      "family": "public",
+      "route": "/q/invalid-branding-check",
+      "violations": []
+    },
+    {
+      "family": "firm",
+      "route": "/app",
+      "violations": []
+    },
+    {
+      "family": "portal",
+      "route": "/portal",
+      "violations": []
+    },
+    {
+      "family": "admin",
+      "route": "/admin/organizations",
+      "violations": []
+    }
+  ],
+  "blockedPreviewTelemetryPosts": 15,
+  "demoSignIns": 3,
+  "financialMutations": 0
+}

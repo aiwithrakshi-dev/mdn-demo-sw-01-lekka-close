@@ -1,0 +1,356 @@
+{
+  "checks": [
+    {
+      "name": "Video is the first section immediately after hero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Native controls, inline play, no autoplay and no eager media preload",
+      "passed": true,
+      "detail": {
+        "paused": true,
+        "preload": "none",
+        "autoplay": false,
+        "controls": true,
+        "playsInline": true,
+        "src": "/manus-storage/public/Lekka-Close-Complete-Feature-Tour-mydesignnexus_44feeba3.mp4",
+        "poster": "/manus-storage/public/Lekka-Close-Complete-Feature-Tour-mydesignnexus-poster_f9cc5ccf.webp",
+        "state": 0,
+        "tracks": [
+          {
+            "kind": "captions",
+            "src": "https://8328-irpban94q61bbfzqe2w6c-5c07ca8a.sg2.manus.computer/captions/lekka-close-feature-tour.en.vtt"
+          },
+          {
+            "kind": "chapters",
+            "src": "https://8328-irpban94q61bbfzqe2w6c-5c07ca8a.sg2.manus.computer/captions/lekka-close-feature-tour.chapters.vtt"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Real video and poster use managed project storage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Requested same-origin captions and chapters are wired",
+      "passed": true,
+      "detail": [
+        {
+          "kind": "captions",
+          "src": "https://8328-irpban94q61bbfzqe2w6c-5c07ca8a.sg2.manus.computer/captions/lekka-close-feature-tour.en.vtt"
+        },
+        {
+          "kind": "chapters",
+          "src": "https://8328-irpban94q61bbfzqe2w6c-5c07ca8a.sg2.manus.computer/captions/lekka-close-feature-tour.chapters.vtt"
+        }
+      ]
+    },
+    {
+      "name": "All thirty chapter controls present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Managed real-frame poster loads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "First-use chapter click loads, seeks and plays the actual MP4",
+      "passed": true,
+      "detail": {
+        "duration": 401.567,
+        "time": 126.91281,
+        "paused": false,
+        "width": 1440,
+        "height": 810,
+        "muted": false,
+        "error": null
+      }
+    },
+    {
+      "name": "Decoded video is 1440\u00d7810, approximately 6 minutes 42 seconds",
+      "passed": true,
+      "detail": {
+        "duration": 401.567,
+        "time": 126.91281,
+        "paused": false,
+        "width": 1440,
+        "height": 810,
+        "muted": false,
+        "error": null
+      }
+    },
+    {
+      "name": "English captions are loaded and enabled",
+      "passed": true,
+      "detail": [
+        {
+          "kind": "captions",
+          "language": "en",
+          "mode": "showing",
+          "cues": 126
+        },
+        {
+          "kind": "chapters",
+          "language": "en",
+          "mode": "disabled",
+          "cues": 0
+        }
+      ]
+    },
+    {
+      "name": "Native video responds to keyboard play",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Native video enters and exits fullscreen",
+      "passed": true,
+      "detail": {
+        "entered": true,
+        "exited": true
+      }
+    },
+    {
+      "name": "Managed media supports byte-range requests for seeking",
+      "passed": true,
+      "detail": {
+        "status": 206,
+        "contentType": "video/mp4",
+        "range": "bytes 0-1023/20511585"
+      }
+    },
+    {
+      "name": "Media is served as video/mp4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Initial range body has exactly 1024 bytes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Late chapter seeking works",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Video decodes cleanly through the end",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Full 30-chapter transcript is available without playing media",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Video section has zero serious/critical axe findings",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Inserted section adopts dark tokens without horizontal overflow",
+      "passed": true,
+      "detail": {
+        "background": "rgb(21, 24, 29)",
+        "text": "rgb(236, 238, 242)",
+        "overflow": false
+      }
+    },
+    {
+      "name": "360px layout has no horizontal overflow, wrapping chapter text, and readable touch targets",
+      "passed": true,
+      "detail": {
+        "width": 360,
+        "scroll": 360,
+        "video": {
+          "x": 9,
+          "y": -760.0625,
+          "width": 342,
+          "height": 192.375,
+          "top": -760.0625,
+          "right": 351,
+          "bottom": -567.6875,
+          "left": 9
+        },
+        "buttons": [
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          },
+          {
+            "height": 61.4375,
+            "whiteSpace": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mobile transcript and footer actions meet 44px touch height",
+      "passed": true,
+      "detail": [
+        {
+          "label": "Read the complete transcript",
+          "height": 44.796875
+        },
+        {
+          "label": "Download MP4",
+          "height": 44
+        },
+        {
+          "label": "Try the live demo",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "name": "No JavaScript page errors during normal playback",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Failed media shows retry and download recovery",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Mobile recovery actions are fully visible and at least 44px high",
+      "passed": true,
+      "detail": [
+        {
+          "height": 46.796875,
+          "fullyInside": true
+        },
+        {
+          "height": 44,
+          "fullyInside": true
+        }
+      ]
+    },
+    {
+      "name": "Retry successfully reloads real media metadata",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 25,
+  "failed": 0
+}

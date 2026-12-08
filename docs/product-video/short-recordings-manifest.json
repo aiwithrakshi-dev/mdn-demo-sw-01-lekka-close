@@ -1,0 +1,57 @@
+[
+  {
+    "source": "landing-scroll-walkthrough.mp4",
+    "historicalCheckpoint": "f529086498d2b85639315fdcbfbae85f2317dc91",
+    "sourceSha256": "dc838e78d9c006f0aa644cc2e15035d8d67fda61aaeb5776f5ecb109e583ac80",
+    "sourceDuration": 12.366667,
+    "speechDuration": 15.72,
+    "closingFrameHold": 0,
+    "filename": "Lekka-Close-Landing-Walkthrough-mydesignnexus.mp4",
+    "bytes": 1098565,
+    "sha256": "1f99b68d1eff4549b837f0292594fba8f23e2b5bd305fa9bde1a5a034389d0f1",
+    "duration": 16.433333,
+    "originalActionsUnchanged": true,
+    "fullDecode": "passed",
+    "speechAlignedSourceTimingMap": [
+      {
+        "source": 0,
+        "output": 0
+      },
+      {
+        "source": 1,
+        "output": 4.1499999999999995
+      },
+      {
+        "source": 4,
+        "output": 11.21
+      },
+      {
+        "source": 8,
+        "output": 12.97
+      },
+      {
+        "source": 12.366667,
+        "output": 16.42
+      }
+    ],
+    "watermark": "mydesignnexus",
+    "contact": "+91 8861 241984"
+  },
+  {
+    "source": "matching-decision.mp4",
+    "historicalCheckpoint": "f529086498d2b85639315fdcbfbae85f2317dc91",
+    "sourceSha256": "7e51d9ef26b14446a7746c61e144f61c8c90a459c38659d5ed7fae2d858b9169",
+    "sourceDuration": 10.233333,
+    "speechDuration": 11.4,
+    "closingFrameHold": 1.8666669999999996,
+    "filename": "Lekka-Close-Matching-Demonstration-mydesignnexus.mp4",
+    "bytes": 405497,
+    "sha256": "bfe75eacb2b8c6a06abc8ff822d0e6bf4070fd60fcf8a885f3947c754bc76357",
+    "duration": 12.1,
+    "originalActionsUnchanged": true,
+    "fullDecode": "passed",
+    "speechAlignedSourceTimingMap": [],
+    "watermark": "mydesignnexus",
+    "contact": "+91 8861 241984"
+  }
+]

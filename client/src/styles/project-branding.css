@@ -1,0 +1,114 @@
+/* Project credit: Designed and developed by https://www.mydesignnexus.in/ | mydesignnexus. */
+
+body:has(.project-watermark) {
+  padding-block-start: var(--s6);
+}
+
+.project-watermark {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  block-size: var(--s6);
+  padding-inline: var(--s4);
+  border-block-end: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  font-weight: 500;
+  line-height: var(--s4);
+  pointer-events: none;
+  user-select: none;
+}
+
+.app-frame .sidebar {
+  inset-block-start: var(--s6);
+}
+
+body .topbar,
+body .portal-nav {
+  top: var(--s6);
+}
+
+.project-attribution {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 var(--s2);
+  padding: var(--s3) var(--s4);
+  border-block-start: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.project-attribution a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 2.75rem;
+  max-inline-size: 100%;
+  padding-inline: var(--s1);
+  border-radius: var(--r-sm);
+  color: var(--primary);
+  overflow-wrap: anywhere;
+  white-space: normal;
+  text-decoration: underline;
+  text-underline-offset: var(--s1);
+}
+
+.project-attribution a:hover {
+  color: var(--ink);
+  background: var(--surface-2);
+}
+
+.project-attribution a:active {
+  background: var(--surface);
+}
+
+.project-attribution a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: var(--s1);
+}
+
+@media (min-width: 1200px) {
+  body:has(.app-frame) .project-attribution {
+    margin-inline-start: 232px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  body:has(.app-frame) .project-attribution {
+    margin-inline-start: 208px;
+  }
+}
+
+@media (max-width: 767px) {
+  body:has(.app-frame) .project-attribution {
+    padding-block-end: calc(var(--s20) + env(safe-area-inset-bottom));
+  }
+}
+
+@media print {
+  body:has(.project-watermark) {
+    padding-block-start: 0;
+  }
+
+  .project-watermark {
+    position: static;
+    margin: var(--s2) auto;
+  }
+
+  body:has(.app-frame) .project-attribution {
+    margin-inline-start: 0;
+    padding-block-end: var(--s3);
+  }
+}

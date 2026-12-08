@@ -1,0 +1,18 @@
+{
+  "scenes": 30,
+  "speechTimedActions": 23,
+  "largestSchedulingLatenessSeconds": 0.004000000000000448,
+  "zeroBlockedBusinessWrites": true,
+  "zeroPageErrors": true,
+  "adminMask": {
+    "id": "29-admin",
+    "path": "/admin/organizations",
+    "targetSeconds": 13.066666667,
+    "privacyChecked": true,
+    "privateRowsMaskedBeforeCapture": 1,
+    "noPrivateRows": false,
+    "actualSeconds": 13.9,
+    "bytes": 98272
+  },
+  "resumePolicy": "First five new verified scenes retained; repaired failed sixth scene and recorded all remaining new scenes."
+}

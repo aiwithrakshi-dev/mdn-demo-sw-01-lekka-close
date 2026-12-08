@@ -1,0 +1,33 @@
+{
+  "period": "2026-11",
+  "checks": [
+    {
+      "firm": "sahyadri",
+      "client": "Annapoorna Provision Stores",
+      "newVisibleInvoices": 12,
+      "newBankTransactions": 12,
+      "statusMix": {
+        "duplicate": 2,
+        "books_only": 2,
+        "exact": 4,
+        "with_differences": 2,
+        "gstr2b_only": 2
+      },
+      "passed": true
+    },
+    {
+      "firm": "kaveri",
+      "client": "BlueOak Digital Solutions",
+      "newVisibleInvoices": 12,
+      "newBankTransactions": 12,
+      "statusMix": {
+        "duplicate": 2,
+        "books_only": 2,
+        "gstr2b_only": 2,
+        "with_differences": 2,
+        "exact": 4
+      },
+      "passed": true
+    }
+  ]
+}

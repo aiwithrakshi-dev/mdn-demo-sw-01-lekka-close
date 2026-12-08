@@ -1,0 +1,20 @@
+/* Project credit: Designed and developed by https://www.mydesignnexus.in/ | mydesignnexus */
+:root {
+  --paper:#F6F5F1; --surface:#FFFFFF; --surface-2:#EEECE6; --rule:#DEDAD0; --rule-strong:#C9C3B4; --ink:#15171C; --ink-2:#5B606A; --primary:#1F3C88; --on-primary:#FFFFFF; --brand:#A4231B; --brass:#A8741A; --matched:#17734A; --mismatch:#B42318;
+  --font-sans:'IBM Plex Sans','Noto Sans Kannada','IBM Plex Sans Devanagari',sans-serif; --font-mono:'IBM Plex Mono',monospace;
+  --text-display:clamp(2.5rem,4.2vw,3.5rem); --text-h1:1.875rem; --text-h2:1.375rem; --text-h3:1.0625rem; --text-body:.9375rem; --text-sm:.8125rem; --text-label:.75rem; --text-figure:2.25rem;
+  --s1:.25rem; --s2:.5rem; --s3:.75rem; --s4:1rem; --s5:1.25rem; --s6:1.5rem; --s8:2rem; --s10:2.5rem; --s14:3.5rem; --s20:5rem;
+  --r-sm:.375rem; --r-md:.625rem; --r-lg:1rem;
+  --shadow-1:0 2px 3px -1px #0000001a,0 1px 0 #191c2105,0 0 0 1px #191c2114;
+  --shadow-2:0 0 0 1px #0000000f,0 3px 3px -1.5px #0000000f,0 12px 12px -6px #0000000f,0 24px 24px -12px #0000000f;
+  --shadow-drag:0 12px 24px #0000001f;
+  --background:var(--paper); --foreground:var(--ink); --card:var(--surface); --card-foreground:var(--ink); --popover:var(--surface); --popover-foreground:var(--ink); --primary-foreground:var(--on-primary); --secondary:var(--surface-2); --secondary-foreground:var(--ink); --muted:var(--surface-2); --muted-foreground:var(--ink-2); --accent:var(--surface-2); --accent-foreground:var(--ink); --destructive:var(--mismatch); --destructive-foreground:var(--on-primary); --border:var(--rule); --input:var(--rule); --ring:var(--primary); --radius:var(--r-md);
+}
+.dark {
+  --paper:#0D0F12; --surface:#15181D; --surface-2:#1C2027; --rule:#2A2F37; --rule-strong:#3A404A; --ink:#ECEEF2; --ink-2:#A3AAB5; --primary:#8DA8F0; --on-primary:#0B1530; --brand:#E2685E; --brass:#E0B45A; --matched:#5CC98F; --mismatch:#F07A6E;
+}
+@theme inline {
+  --color-paper:var(--paper); --color-surface:var(--surface); --color-surface-2:var(--surface-2); --color-rule:var(--rule); --color-rule-strong:var(--rule-strong); --color-ink:var(--ink); --color-ink-2:var(--ink-2); --color-primary:var(--primary); --color-brand:var(--brand); --color-brass:var(--brass); --color-matched:var(--matched); --color-mismatch:var(--mismatch);
+  --color-background:var(--paper); --color-foreground:var(--ink); --color-card:var(--surface); --color-card-foreground:var(--ink); --color-popover:var(--surface); --color-popover-foreground:var(--ink); --color-secondary:var(--surface-2); --color-secondary-foreground:var(--ink); --color-muted:var(--surface-2); --color-muted-foreground:var(--ink-2); --color-accent:var(--surface-2); --color-accent-foreground:var(--ink); --color-destructive:var(--mismatch); --color-border:var(--rule); --color-input:var(--rule); --color-ring:var(--primary);
+  --font-sans:var(--font-sans); --font-mono:var(--font-mono);
+}

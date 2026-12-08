@@ -1,0 +1,141 @@
+{
+  "source": "Actual Chromium app screens recorded from Xvfb with FFmpeg x11grab",
+  "viewport": {
+    "width": 1440,
+    "height": 810
+  },
+  "fps": 30,
+  "financialMutations": [],
+  "consoleErrors": [],
+  "clips": [
+    {
+      "id": "01-introduction",
+      "path": "/app",
+      "targetSeconds": 10.08,
+      "file": "01-introduction.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 10.633333,
+      "bytes": 163889,
+      "sha256": "f9980ccb634dcb8e6acd37b2e58216630b2d4f9d25d067a6c23f2684bdf66623"
+    },
+    {
+      "id": "02-dashboard",
+      "path": "/app",
+      "targetSeconds": 10.96,
+      "file": "02-dashboard.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 11.666667,
+      "bytes": 298355,
+      "sha256": "8112aaf3df5591fd7b022bdf1b099ffc940ae3776b7bb7d474e03385595b5894"
+    },
+    {
+      "id": "03-clients",
+      "path": "/app/clients",
+      "targetSeconds": 12.16,
+      "file": "03-clients.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 12.9,
+      "bytes": 183558,
+      "sha256": "e25870fee3f89e07d636ffc099c598a284ed9a4c89db4543f8fd210933e74c84"
+    },
+    {
+      "id": "04-documents",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=documents",
+      "targetSeconds": 11.08,
+      "file": "04-documents.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 11.766667,
+      "bytes": 368944,
+      "sha256": "97121e9a1fd8dbc17827cdb7363029709c69d090d7ed1118b2b5a7a88a24d3ee"
+    },
+    {
+      "id": "05-reconciliation",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=recon",
+      "targetSeconds": 16.34,
+      "file": "05-reconciliation.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 17.0,
+      "bytes": 387190,
+      "sha256": "c06f29c65c2cec9e955a802e369846db54b372c3484ad732ac2ee0722a27659d"
+    },
+    {
+      "id": "06-bank",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=bank",
+      "targetSeconds": 12.479,
+      "file": "06-bank.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 13.233333,
+      "bytes": 260883,
+      "sha256": "4c124d3cd32a53f9931378ed96b217eb472a80624ee1056ffc52264f2261c135"
+    },
+    {
+      "id": "07-worksheet",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=sales",
+      "targetSeconds": 14.241,
+      "file": "07-worksheet.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 14.966667,
+      "bytes": 490193,
+      "sha256": "10732f96a515af82f40458c95c6c05da474e63b4d38545e68e523c4c0db195f0"
+    },
+    {
+      "id": "08-review-queries",
+      "path": "/app/review",
+      "targetSeconds": 12.7,
+      "file": "08-review-queries.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 13.433333,
+      "bytes": 450783,
+      "sha256": "3bf567b71a6efdfc89e48d1bb6736b89ca905ca01e8134797fab8fe6f1afb522"
+    },
+    {
+      "id": "09-portal",
+      "path": "/portal",
+      "targetSeconds": 9.64,
+      "file": "09-portal.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 10.4,
+      "bytes": 136408,
+      "sha256": "5bebc1fd4072a5a28e9bca0ceb95618badf2770c60df33b837d729d33a3ba562"
+    },
+    {
+      "id": "10-practice",
+      "path": "/app/calendar",
+      "targetSeconds": 14.7,
+      "file": "10-practice.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 15.933333,
+      "bytes": 297216,
+      "sha256": "9b9436721620f41ce7f56272eb8cf9093aede4cd6fcf1ee934b40a34df20dd2d"
+    },
+    {
+      "id": "11-administration",
+      "path": "/admin/organizations",
+      "targetSeconds": 17.34,
+      "file": "11-administration.mp4",
+      "privacyChecked": true,
+      "actualSeconds": 18.066667,
+      "bytes": 128293,
+      "sha256": "95c706915e16d05edbda51ca440e1c318df7018656addc8fdc0166f567f2b133"
+    }
+  ],
+  "privacyReview": {
+    "captureGuardScope": "Tokens, credential views, outbox and financial mutation blocking",
+    "finalFrameReview": "Opening, reconciliation, worksheet source trace, portal and closing reviewed",
+    "postprocessRedactions": [
+      {
+        "chapterId": "11-administration",
+        "reason": "Unrelated non-demo workspace identity",
+        "rectangle": {
+          "x": 32,
+          "y": 499,
+          "width": 1376,
+          "height": 84
+        },
+        "method": "FFmpeg deterministic strong blur",
+        "visuallyVerified": true
+      }
+    ],
+    "preliminaryUpload": "Protected under exact top-level private storage; public source removed, final object access denied"
+  }
+}

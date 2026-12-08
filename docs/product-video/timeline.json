@@ -1,0 +1,129 @@
+{
+  "duration": 141.72,
+  "audioDuration": 123.72,
+  "outroHold": 3,
+  "chapterPause": 1.5,
+  "chapters": [
+    {
+      "id": "01-introduction",
+      "title": "The month-end workspace",
+      "text": "Meet Lekka Close: one workspace for your practice's month-end close. This walkthrough uses fictional demo data and real app screens. Nothing is filed.",
+      "start": 0.0,
+      "sourceStart": 0,
+      "sourceEnd": 8.58,
+      "pauseAfter": 1.5,
+      "duration": 10.08,
+      "end": 10.08
+    },
+    {
+      "id": "02-dashboard",
+      "title": "Practice dashboard",
+      "text": "Start from the practice dashboard. Choose the month, check client progress, and see the work that needs attention. Open a client to move from the practice view into the detail.",
+      "start": 10.08,
+      "sourceStart": 8.58,
+      "sourceEnd": 18.04,
+      "pauseAfter": 1.5,
+      "duration": 10.96,
+      "end": 21.04
+    },
+    {
+      "id": "03-clients",
+      "title": "Clients and monthly checklists",
+      "text": "The client portfolio keeps businesses, responsible team members, and period status together. Search for Annapoorna, then open November's workspace. Its checklist makes the next steps visible.",
+      "start": 21.04,
+      "sourceStart": 18.04,
+      "sourceEnd": 28.7,
+      "pauseAfter": 1.5,
+      "duration": 12.16,
+      "end": 33.2
+    },
+    {
+      "id": "04-documents",
+      "title": "Documents and imports",
+      "text": "Bring source documents into the month. The import area offers sample files, upload controls, and import history. Existing documents remain available from the period workspace.",
+      "start": 33.2,
+      "sourceStart": 28.7,
+      "sourceEnd": 38.28,
+      "pauseAfter": 1.5,
+      "duration": 11.08,
+      "end": 44.28
+    },
+    {
+      "id": "05-reconciliation",
+      "title": "Purchases versus GSTR-2B",
+      "text": "In reconciliation, compare purchases with G S T R two B. Filter exact matches, differences, and entries missing from either side. Search by invoice or supplier and inspect a pair before deciding. This recording leaves existing decisions unchanged.",
+      "start": 44.28,
+      "sourceStart": 38.28,
+      "sourceEnd": 53.12,
+      "pauseAfter": 1.5,
+      "duration": 16.34,
+      "end": 60.62
+    },
+    {
+      "id": "06-bank",
+      "title": "Bank review and rules",
+      "text": "The bank view brings statement lines and ledger categories together. Filter unexplained transactions to focus the review. Existing narration rules show how recurring entries can be categorised consistently.",
+      "start": 60.62,
+      "sourceStart": 53.12,
+      "sourceEnd": 64.099,
+      "pauseAfter": 1.5,
+      "duration": 12.479,
+      "end": 73.099
+    },
+    {
+      "id": "07-worksheet",
+      "title": "Sales and the draft worksheet",
+      "text": "Sales records feed the outward-supply summary. The worksheet is a draft illustration, not a complete or filed G S T R three B. Open a figure to see its linked records, and have a qualified professional verify the tax treatment.",
+      "start": 73.099,
+      "sourceStart": 64.099,
+      "sourceEnd": 76.84,
+      "pauseAfter": 1.5,
+      "duration": 14.241,
+      "end": 87.34
+    },
+    {
+      "id": "08-review-queries",
+      "title": "Review and client queries",
+      "text": "The review queue brings outstanding exceptions into one place. Client queries keep the question, language, channel, and answer together. Delivery is simulated in this demo; no real messages are sent.",
+      "start": 87.34,
+      "sourceStart": 76.84,
+      "sourceEnd": 88.04,
+      "pauseAfter": 1.5,
+      "duration": 12.7,
+      "end": 100.04
+    },
+    {
+      "id": "09-portal",
+      "title": "The separate client portal",
+      "text": "Switch to the client portal to see the business's own periods, questions, and documents. This is a separate client view, rather than the firm's full portfolio.",
+      "start": 100.04,
+      "sourceStart": 88.04,
+      "sourceEnd": 96.18,
+      "pauseAfter": 1.5,
+      "duration": 9.64,
+      "end": 109.68
+    },
+    {
+      "id": "10-practice",
+      "title": "Calendar, reports and team",
+      "text": "Return to the practice for the compliance calendar, reports, and activity trail. Review due dates, compare client progress, and inspect the history behind the work. Team and compliance settings keep responsibilities and defaults visible.",
+      "start": 109.68,
+      "sourceStart": 96.18,
+      "sourceEnd": 109.38,
+      "pauseAfter": 1.5,
+      "duration": 14.7,
+      "end": 124.38
+    },
+    {
+      "id": "11-administration",
+      "title": "Administration and demo boundaries",
+      "text": "The platform console provides a separate administration view. Job examples are explicitly simulated, not executed background jobs. Lekka Close keeps the work organised, while people remain responsible for review and filing elsewhere.",
+      "start": 124.38,
+      "sourceStart": 109.38,
+      "sourceEnd": 123.72,
+      "pauseAfter": 3,
+      "duration": 17.34,
+      "end": 141.72
+    }
+  ]
+}

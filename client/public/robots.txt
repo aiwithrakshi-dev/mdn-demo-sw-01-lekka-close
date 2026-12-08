@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /app
+Disallow: /portal
+Disallow: /admin
+Disallow: /q/
+Disallow: /invite/
+Disallow: /reset-password/

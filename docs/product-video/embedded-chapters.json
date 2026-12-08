@@ -1,0 +1,125 @@
+{
+    "chapters": [
+        {
+            "id": 0,
+            "time_base": "1/1000",
+            "start": 0,
+            "start_time": "0.000000",
+            "end": 10080,
+            "end_time": "10.080000",
+            "tags": {
+                "title": "The month-end workspace"
+            }
+        },
+        {
+            "id": 1,
+            "time_base": "1/1000",
+            "start": 10080,
+            "start_time": "10.080000",
+            "end": 21040,
+            "end_time": "21.040000",
+            "tags": {
+                "title": "Practice dashboard"
+            }
+        },
+        {
+            "id": 2,
+            "time_base": "1/1000",
+            "start": 21040,
+            "start_time": "21.040000",
+            "end": 33200,
+            "end_time": "33.200000",
+            "tags": {
+                "title": "Clients and monthly checklists"
+            }
+        },
+        {
+            "id": 3,
+            "time_base": "1/1000",
+            "start": 33200,
+            "start_time": "33.200000",
+            "end": 44280,
+            "end_time": "44.280000",
+            "tags": {
+                "title": "Documents and imports"
+            }
+        },
+        {
+            "id": 4,
+            "time_base": "1/1000",
+            "start": 44280,
+            "start_time": "44.280000",
+            "end": 60620,
+            "end_time": "60.620000",
+            "tags": {
+                "title": "Purchases versus GSTR-2B"
+            }
+        },
+        {
+            "id": 5,
+            "time_base": "1/1000",
+            "start": 60620,
+            "start_time": "60.620000",
+            "end": 73099,
+            "end_time": "73.099000",
+            "tags": {
+                "title": "Bank review and rules"
+            }
+        },
+        {
+            "id": 6,
+            "time_base": "1/1000",
+            "start": 73099,
+            "start_time": "73.099000",
+            "end": 87340,
+            "end_time": "87.340000",
+            "tags": {
+                "title": "Sales and the draft worksheet"
+            }
+        },
+        {
+            "id": 7,
+            "time_base": "1/1000",
+            "start": 87340,
+            "start_time": "87.340000",
+            "end": 100040,
+            "end_time": "100.040000",
+            "tags": {
+                "title": "Review and client queries"
+            }
+        },
+        {
+            "id": 8,
+            "time_base": "1/1000",
+            "start": 100040,
+            "start_time": "100.040000",
+            "end": 109680,
+            "end_time": "109.680000",
+            "tags": {
+                "title": "The separate client portal"
+            }
+        },
+        {
+            "id": 9,
+            "time_base": "1/1000",
+            "start": 109680,
+            "start_time": "109.680000",
+            "end": 124380,
+            "end_time": "124.380000",
+            "tags": {
+                "title": "Calendar, reports and team"
+            }
+        },
+        {
+            "id": 10,
+            "time_base": "1/1000",
+            "start": 124380,
+            "start_time": "124.380000",
+            "end": 141720,
+            "end_time": "141.720000",
+            "tags": {
+                "title": "Administration and demo boundaries"
+            }
+        }
+    ]
+}

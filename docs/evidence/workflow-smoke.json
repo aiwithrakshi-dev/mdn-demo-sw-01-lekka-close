@@ -1,0 +1,107 @@
+{
+  "scope": "Sahyadri demo fixture; synthetic test rows only",
+  "results": [
+    {
+      "check": "demo firm scope",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "clients": 32
+      }
+    },
+    {
+      "check": "real sample download",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "check": "sample purchase import",
+      "passed": true,
+      "detail": {
+        "http": 201,
+        "imported": 0,
+        "skipped": 1,
+        "errors": []
+      }
+    },
+    {
+      "check": "same source re-import deduplicates",
+      "passed": true,
+      "detail": {
+        "http": 201,
+        "imported": 0,
+        "skipped": 1
+      }
+    },
+    {
+      "check": "Kannada query created with simulated link",
+      "passed": true,
+      "detail": 201
+    },
+    {
+      "check": "query token shows only target request",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "check": "token-scoped private attachment upload",
+      "passed": true,
+      "detail": 201
+    },
+    {
+      "check": "reply and attachment reflected on query",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "check": "linked exception updated for staff review, not auto-resolved",
+      "passed": true,
+      "detail": "query_sent"
+    },
+    {
+      "check": "unauthenticated document download denied",
+      "passed": true,
+      "detail": 401
+    },
+    {
+      "check": "scoped staff download authorized",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "check": "demo invitation created",
+      "passed": true,
+      "detail": 201
+    },
+    {
+      "check": "invitation resolves target firm and role",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "check": "invitation joins target firm",
+      "passed": true,
+      "detail": 201
+    },
+    {
+      "check": "invitation single-use replay rejected",
+      "passed": true,
+      "detail": 404
+    },
+    {
+      "check": "demo reset link prepared",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "check": "reset token consumed",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "check": "reset token replay rejected",
+      "passed": true,
+      "detail": 400
+    }
+  ]
+}

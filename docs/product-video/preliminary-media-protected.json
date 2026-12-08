@@ -1,0 +1,16 @@
+[
+  {
+    "check": "retired preliminary media",
+    "redirectStatuses": [
+      307
+    ],
+    "finalStatus": 403,
+    "blocked": true
+  },
+  {
+    "check": "private review media",
+    "redirectStatuses": [],
+    "finalStatus": 404,
+    "blocked": true
+  }
+]

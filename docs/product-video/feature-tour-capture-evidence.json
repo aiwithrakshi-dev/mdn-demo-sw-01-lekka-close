@@ -1,0 +1,420 @@
+{
+  "source": "Actual headed Chromium pixels via Xvfb/FFmpeg x11grab",
+  "viewport": {
+    "width": 1440,
+    "height": 810
+  },
+  "fps": 30,
+  "blockedBusinessWrites": [],
+  "pageErrors": [],
+  "telemetryBlocked": 319,
+  "clips": [
+    {
+      "id": "01-welcome",
+      "path": "/",
+      "targetSeconds": 15.266666667,
+      "privacyChecked": true,
+      "actualSeconds": 16.1,
+      "bytes": 213373
+    },
+    {
+      "id": "02-sign-in",
+      "path": "/login",
+      "targetSeconds": 12.866666667,
+      "privacyChecked": true,
+      "actualSeconds": 13.833333,
+      "bytes": 153207
+    },
+    {
+      "id": "03-sign-up",
+      "path": "/signup",
+      "targetSeconds": 11.5,
+      "privacyChecked": true,
+      "actualSeconds": 12.433333,
+      "bytes": 175126
+    },
+    {
+      "id": "04-recovery",
+      "path": "/forgot-password",
+      "targetSeconds": 12.166666667,
+      "privacyChecked": true,
+      "actualSeconds": 13.1,
+      "bytes": 131064
+    },
+    {
+      "id": "05-dashboard",
+      "path": "/app",
+      "targetSeconds": 13.266666667,
+      "privacyChecked": true,
+      "actualSeconds": 14.2,
+      "bytes": 161638
+    },
+    {
+      "id": "06-clients",
+      "path": "/app/clients",
+      "targetSeconds": 11.866666667,
+      "privacyChecked": true,
+      "actualSeconds": 12.7,
+      "bytes": 151805
+    },
+    {
+      "id": "07-client-detail",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001",
+      "targetSeconds": 11.566666667,
+      "privacyChecked": true,
+      "actualSeconds": 12.466667,
+      "bytes": 153220
+    },
+    {
+      "id": "08-checklist",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11",
+      "targetSeconds": 13.266666667,
+      "privacyChecked": true,
+      "actualSeconds": 14.2,
+      "bytes": 161137
+    },
+    {
+      "id": "09-documents",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=documents",
+      "targetSeconds": 11.533333333,
+      "privacyChecked": true,
+      "actualSeconds": 12.5,
+      "bytes": 217350
+    },
+    {
+      "id": "10-imports",
+      "path": "/app/imports",
+      "targetSeconds": 13.6,
+      "privacyChecked": true,
+      "actualSeconds": 14.5,
+      "bytes": 184306
+    },
+    {
+      "id": "11-reconciliation",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=recon",
+      "targetSeconds": 17.966666667,
+      "privacyChecked": true,
+      "actualSeconds": 18.866667,
+      "bytes": 316770
+    },
+    {
+      "id": "12-bank",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=bank",
+      "targetSeconds": 14.466666667,
+      "privacyChecked": true,
+      "actualSeconds": 15.333333,
+      "bytes": 185350
+    },
+    {
+      "id": "13-rules",
+      "path": "/app/rules",
+      "targetSeconds": 13.2,
+      "privacyChecked": true,
+      "actualSeconds": 14.1,
+      "bytes": 172070
+    },
+    {
+      "id": "14-sales",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=sales",
+      "targetSeconds": 13.8,
+      "privacyChecked": true,
+      "actualSeconds": 14.733333,
+      "bytes": 157644
+    },
+    {
+      "id": "15-worksheet",
+      "path": "/app/clients/10000000-0000-4000-8000-000000000001/periods/2026-11?tab=worksheet",
+      "targetSeconds": 13.3,
+      "privacyChecked": true,
+      "actualSeconds": 14.133333,
+      "bytes": 177744
+    },
+    {
+      "id": "16-review",
+      "path": "/app/review",
+      "targetSeconds": 13.833333333,
+      "privacyChecked": true,
+      "actualSeconds": 14.766667,
+      "bytes": 190761
+    },
+    {
+      "id": "17-queries",
+      "path": "/app/queries",
+      "targetSeconds": 13.633333333,
+      "privacyChecked": true,
+      "actualSeconds": 14.566667,
+      "bytes": 222070
+    },
+    {
+      "id": "18-portal",
+      "path": "/portal",
+      "targetSeconds": 12.5,
+      "privacyChecked": true,
+      "actualSeconds": 13.433333,
+      "bytes": 98979
+    },
+    {
+      "id": "19-requests",
+      "path": "/portal/queries",
+      "targetSeconds": 12.266666667,
+      "privacyChecked": true,
+      "actualSeconds": 13.2,
+      "bytes": 111927
+    },
+    {
+      "id": "20-portal-documents",
+      "path": "/portal/documents",
+      "targetSeconds": 10.7,
+      "privacyChecked": true,
+      "actualSeconds": 11.633333,
+      "bytes": 84408
+    },
+    {
+      "id": "21-calendar",
+      "path": "/app/calendar",
+      "targetSeconds": 12.166666667,
+      "privacyChecked": true,
+      "actualSeconds": 13.0,
+      "bytes": 136277
+    },
+    {
+      "id": "22-reports",
+      "path": "/app/reports",
+      "targetSeconds": 13.2,
+      "privacyChecked": true,
+      "actualSeconds": 14.1,
+      "bytes": 164457
+    },
+    {
+      "id": "23-activity",
+      "path": "/app/activity",
+      "targetSeconds": 13.7,
+      "privacyChecked": true,
+      "actualSeconds": 14.633333,
+      "bytes": 151410
+    },
+    {
+      "id": "24-firm",
+      "path": "/app/settings/firm",
+      "targetSeconds": 10.966666667,
+      "privacyChecked": true,
+      "actualSeconds": 11.866667,
+      "bytes": 115126
+    },
+    {
+      "id": "25-compliance",
+      "path": "/app/settings/compliance",
+      "targetSeconds": 15.833333333,
+      "privacyChecked": true,
+      "actualSeconds": 16.766667,
+      "bytes": 200145
+    },
+    {
+      "id": "26-team",
+      "path": "/app/settings/team",
+      "targetSeconds": 14.5,
+      "privacyChecked": true,
+      "actualSeconds": 15.433333,
+      "bytes": 130059
+    },
+    {
+      "id": "27-account",
+      "path": "/app/settings/account",
+      "targetSeconds": 14.033333333,
+      "privacyChecked": true,
+      "actualSeconds": 14.9,
+      "bytes": 171135
+    },
+    {
+      "id": "28-design",
+      "path": "/app/design-system",
+      "targetSeconds": 13.033333333,
+      "privacyChecked": true,
+      "actualSeconds": 13.966667,
+      "bytes": 149072
+    },
+    {
+      "id": "29-admin",
+      "path": "/admin/organizations",
+      "targetSeconds": 13.066666667,
+      "privacyChecked": true,
+      "privateRowsMaskedBeforeCapture": 1,
+      "noPrivateRows": false,
+      "actualSeconds": 13.9,
+      "bytes": 98272
+    },
+    {
+      "id": "30-contact",
+      "path": "/login",
+      "targetSeconds": 18.5,
+      "privacyChecked": true,
+      "actualSeconds": 19.433333,
+      "bytes": 226988
+    }
+  ],
+  "actions": [
+    {
+      "chapter": "02-sign-in",
+      "spokenPhrase": "Choose a role",
+      "plannedSeconds": 6.59,
+      "actualSeconds": 6.593,
+      "localOnly": true
+    },
+    {
+      "chapter": "03-sign-up",
+      "spokenPhrase": "guided setup",
+      "plannedSeconds": 5.75,
+      "actualSeconds": 5.753,
+      "localOnly": true
+    },
+    {
+      "chapter": "05-dashboard",
+      "spokenPhrase": "Change the working month",
+      "plannedSeconds": 5.85,
+      "actualSeconds": 5.853,
+      "localOnly": true
+    },
+    {
+      "chapter": "06-clients",
+      "spokenPhrase": "Search for",
+      "plannedSeconds": 5.89,
+      "actualSeconds": 5.893,
+      "localOnly": true
+    },
+    {
+      "chapter": "07-client-detail",
+      "spokenPhrase": "Choose a period",
+      "plannedSeconds": 4.53,
+      "actualSeconds": 4.532,
+      "localOnly": true
+    },
+    {
+      "chapter": "09-documents",
+      "spokenPhrase": "row counts",
+      "plannedSeconds": 3.07,
+      "actualSeconds": 3.072,
+      "localOnly": true
+    },
+    {
+      "chapter": "10-imports",
+      "spokenPhrase": "Sample downloads",
+      "plannedSeconds": 5.31,
+      "actualSeconds": 5.312,
+      "localOnly": true
+    },
+    {
+      "chapter": "11-reconciliation",
+      "spokenPhrase": "Select exact matches",
+      "plannedSeconds": 4.11,
+      "actualSeconds": 4.112,
+      "localOnly": true
+    },
+    {
+      "chapter": "11-reconciliation",
+      "spokenPhrase": "then differences",
+      "plannedSeconds": 5.81,
+      "actualSeconds": 5.813,
+      "localOnly": true
+    },
+    {
+      "chapter": "11-reconciliation",
+      "spokenPhrase": "Search for",
+      "plannedSeconds": 8.41,
+      "actualSeconds": 8.413,
+      "localOnly": true
+    },
+    {
+      "chapter": "11-reconciliation",
+      "spokenPhrase": "Selecting a row",
+      "plannedSeconds": 11.43,
+      "actualSeconds": 11.431,
+      "localOnly": true
+    },
+    {
+      "chapter": "12-bank",
+      "spokenPhrase": "Select unexplained entries",
+      "plannedSeconds": 5.51,
+      "actualSeconds": 5.513,
+      "localOnly": true
+    },
+    {
+      "chapter": "13-rules",
+      "spokenPhrase": "Open the rule form",
+      "plannedSeconds": 3.57,
+      "actualSeconds": 3.572,
+      "localOnly": true
+    },
+    {
+      "chapter": "13-rules",
+      "spokenPhrase": "we close the form",
+      "plannedSeconds": 10.07,
+      "actualSeconds": 10.073,
+      "localOnly": true
+    },
+    {
+      "chapter": "15-worksheet",
+      "spokenPhrase": "Open a figure",
+      "plannedSeconds": 6.63,
+      "actualSeconds": 6.634,
+      "localOnly": true
+    },
+    {
+      "chapter": "16-review",
+      "spokenPhrase": "Select another item",
+      "plannedSeconds": 3.97,
+      "actualSeconds": 3.974,
+      "localOnly": true
+    },
+    {
+      "chapter": "17-queries",
+      "spokenPhrase": "Open a new draft",
+      "plannedSeconds": 4.99,
+      "actualSeconds": 4.993,
+      "localOnly": true
+    },
+    {
+      "chapter": "20-portal-documents",
+      "spokenPhrase": "Previously shared documents",
+      "plannedSeconds": 3.79,
+      "actualSeconds": 3.793,
+      "localOnly": true
+    },
+    {
+      "chapter": "21-calendar",
+      "spokenPhrase": "Switch to the list",
+      "plannedSeconds": 4.15,
+      "actualSeconds": 4.152,
+      "localOnly": true
+    },
+    {
+      "chapter": "23-activity",
+      "spokenPhrase": "Search the history",
+      "plannedSeconds": 5.19,
+      "actualSeconds": 5.192,
+      "localOnly": true
+    },
+    {
+      "chapter": "26-team",
+      "spokenPhrase": "Open the invitation form",
+      "plannedSeconds": 2.85,
+      "actualSeconds": 2.852,
+      "localOnly": true
+    },
+    {
+      "chapter": "27-account",
+      "spokenPhrase": "Workspace data settings",
+      "plannedSeconds": 4.51,
+      "actualSeconds": 4.513,
+      "localOnly": true
+    },
+    {
+      "chapter": "28-design",
+      "spokenPhrase": "Switch themes",
+      "plannedSeconds": 5.77,
+      "actualSeconds": 5.773,
+      "localOnly": true
+    }
+  ],
+  "rehearsal": false,
+  "resumedAfterVerifiedNewChapters": 5
+}

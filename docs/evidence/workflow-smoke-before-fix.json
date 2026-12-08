@@ -1,0 +1,28 @@
+{
+  "scope": "Sahyadri demo fixture; synthetic test rows only",
+  "results": [
+    {
+      "check": "demo firm scope",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "clients": 32
+      }
+    },
+    {
+      "check": "real sample download",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "check": "sample purchase import",
+      "passed": false,
+      "detail": {
+        "http": 500,
+        "imported": null,
+        "skipped": null,
+        "errors": null
+      }
+    }
+  ]
+}

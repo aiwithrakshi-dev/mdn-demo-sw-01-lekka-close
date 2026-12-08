@@ -1,0 +1,22 @@
+{
+  "durationSeconds": 141.72,
+  "width": 1440,
+  "height": 810,
+  "fps": 30,
+  "chapterCount": 11,
+  "captionCues": 44,
+  "fullDecode": "passed",
+  "privacyRedacted": true,
+  "files": [
+    {
+      "filename": "Lekka-Close-Product-Walkthrough.mp4",
+      "bytes": 8605565,
+      "sha256": "263836c8bee99ae30b6b0aa10b925cd0df95b854f234619a724969bd45161653"
+    },
+    {
+      "filename": "Lekka-Close-Product-Walkthrough-poster.webp",
+      "bytes": 61978,
+      "sha256": "75cb5cac2e1065eca7ce3681df43c6de8923f9aaf4d5d521bb81072232ae9e54"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scope": "synthetic Sahyadri demo purchase rows only",
+  "results": [
+    {
+      "check": "fresh synthetic purchase inserts one row",
+      "passed": true,
+      "details": {
+        "http": 201,
+        "imported": 1,
+        "skipped": 0
+      }
+    },
+    {
+      "check": "identical purchase replay inserts zero",
+      "passed": true,
+      "details": {
+        "http": 201,
+        "imported": 0,
+        "skipped": 1
+      }
+    },
+    {
+      "check": "invalid GSTIN gives row-level error",
+      "passed": true,
+      "details": {
+        "http": 201,
+        "errors": [
+          {
+            "row": 3,
+            "message": "Supplier GSTIN has an invalid checksum"
+          }
+        ]
+      }
+    },
+    {
+      "check": "malformed CSV returns actionable400",
+      "passed": true,
+      "details": {
+        "http": 400,
+        "code": "INVALID_CSV"
+      }
+    }
+  ]
+}

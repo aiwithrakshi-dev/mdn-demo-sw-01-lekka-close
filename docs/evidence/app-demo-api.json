@@ -1,0 +1,498 @@
+{
+  "target": "local managed app; shared authorized demo database",
+  "results": [
+    {
+      "name": "dummy login admin@lekka.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "role": "admin"
+      }
+    },
+    {
+      "name": "dummy login partner@sahyadri.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "role": "partner"
+      }
+    },
+    {
+      "name": "workspace loads partner@sahyadri.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "clients": 32
+      }
+    },
+    {
+      "name": "dummy login manager@sahyadri.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "role": "manager"
+      }
+    },
+    {
+      "name": "workspace loads manager@sahyadri.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "clients": 32
+      }
+    },
+    {
+      "name": "dummy login associate@sahyadri.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "role": "associate"
+      }
+    },
+    {
+      "name": "workspace loads associate@sahyadri.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "clients": 8
+      }
+    },
+    {
+      "name": "dummy login partner@kaveriledger.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "role": "partner"
+      }
+    },
+    {
+      "name": "workspace loads partner@kaveriledger.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "clients": 18
+      }
+    },
+    {
+      "name": "dummy login owner@annapoorna.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "role": "client"
+      }
+    },
+    {
+      "name": "workspace loads owner@annapoorna.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "clients": 1
+      }
+    },
+    {
+      "name": "portal isolation owner@annapoorna.demo",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "portal has samples and reply links owner@annapoorna.demo",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "dummy login owner@hoysalasilks.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "role": "client"
+      }
+    },
+    {
+      "name": "workspace loads owner@hoysalasilks.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "clients": 1
+      }
+    },
+    {
+      "name": "portal isolation owner@hoysalasilks.demo",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "portal has samples and reply links owner@hoysalasilks.demo",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "dummy login qa-invite-1796298787@lekka.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "role": "associate"
+      }
+    },
+    {
+      "name": "workspace loads qa-invite-1796298787@lekka.demo",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "clients": 0
+      }
+    },
+    {
+      "name": "demo client exists Annapoorna Provision Stores",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "firm rules populated partner@sahyadri.demo",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "multilingual query states partner@sahyadri.demo",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "client activity visible Annapoorna Provision Stores",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "period loads Annapoorna Provision Stores 2026-11",
+      "passed": true,
+      "details": 200
+    },
+    {
+      "name": "populated modules Annapoorna Provision Stores 2026-11",
+      "passed": true,
+      "details": {
+        "invoices": 32,
+        "bank": 60,
+        "documents": 4,
+        "salesSources": 30,
+        "exceptions": 9,
+        "queries": 3
+      }
+    },
+    {
+      "name": "sales hand-check Annapoorna Provision Stores 2026-11",
+      "passed": true,
+      "details": {
+        "taxablePaise": 26250000,
+        "igstPaise": 567000,
+        "cgstPaise": 648000,
+        "sgstPaise": 648000
+      }
+    },
+    {
+      "name": "private CSV Annapoorna Provision Stores 2026-11 gstr2b",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 28,
+        "listedRows": 28
+      }
+    },
+    {
+      "name": "private CSV Annapoorna Provision Stores 2026-11 purchases",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 30,
+        "listedRows": 30
+      }
+    },
+    {
+      "name": "private CSV Annapoorna Provision Stores 2026-11 sales",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 30,
+        "listedRows": 30
+      }
+    },
+    {
+      "name": "private CSV Annapoorna Provision Stores 2026-11 bank",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 60,
+        "listedRows": 60
+      }
+    },
+    {
+      "name": "own portal sample download",
+      "passed": true,
+      "details": 200
+    },
+    {
+      "name": "anonymous sample download denied",
+      "passed": true,
+      "details": 401
+    },
+    {
+      "name": "seeded response link Annapoorna Provision Stores 2026-11",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "language": "kn"
+      }
+    },
+    {
+      "name": "period loads Annapoorna Provision Stores 2026-12",
+      "passed": true,
+      "details": 200
+    },
+    {
+      "name": "populated modules Annapoorna Provision Stores 2026-12",
+      "passed": true,
+      "details": {
+        "invoices": 32,
+        "bank": 60,
+        "documents": 4,
+        "salesSources": 30,
+        "exceptions": 8,
+        "queries": 2
+      }
+    },
+    {
+      "name": "sales hand-check Annapoorna Provision Stores 2026-12",
+      "passed": true,
+      "details": {
+        "taxablePaise": 26250000,
+        "igstPaise": 567000,
+        "cgstPaise": 648000,
+        "sgstPaise": 648000
+      }
+    },
+    {
+      "name": "private CSV Annapoorna Provision Stores 2026-12 sales",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 30,
+        "listedRows": 30
+      }
+    },
+    {
+      "name": "private CSV Annapoorna Provision Stores 2026-12 gstr2b",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 28,
+        "listedRows": 28
+      }
+    },
+    {
+      "name": "private CSV Annapoorna Provision Stores 2026-12 bank",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 60,
+        "listedRows": 60
+      }
+    },
+    {
+      "name": "private CSV Annapoorna Provision Stores 2026-12 purchases",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 30,
+        "listedRows": 30
+      }
+    },
+    {
+      "name": "seeded response link Annapoorna Provision Stores 2026-12",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "language": "kn"
+      }
+    },
+    {
+      "name": "demo client exists BlueOak Digital Solutions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "firm rules populated partner@kaveriledger.demo",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "multilingual query states partner@kaveriledger.demo",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "client activity visible BlueOak Digital Solutions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "period loads BlueOak Digital Solutions 2026-11",
+      "passed": true,
+      "details": 200
+    },
+    {
+      "name": "populated modules BlueOak Digital Solutions 2026-11",
+      "passed": true,
+      "details": {
+        "invoices": 32,
+        "bank": 60,
+        "documents": 4,
+        "salesSources": 30,
+        "exceptions": 8,
+        "queries": 2
+      }
+    },
+    {
+      "name": "sales hand-check BlueOak Digital Solutions 2026-11",
+      "passed": true,
+      "details": {
+        "taxablePaise": 26250000,
+        "igstPaise": 567000,
+        "cgstPaise": 648000,
+        "sgstPaise": 648000
+      }
+    },
+    {
+      "name": "private CSV BlueOak Digital Solutions 2026-11 sales",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 30,
+        "listedRows": 30
+      }
+    },
+    {
+      "name": "private CSV BlueOak Digital Solutions 2026-11 purchases",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 30,
+        "listedRows": 30
+      }
+    },
+    {
+      "name": "private CSV BlueOak Digital Solutions 2026-11 gstr2b",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 28,
+        "listedRows": 28
+      }
+    },
+    {
+      "name": "private CSV BlueOak Digital Solutions 2026-11 bank",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 60,
+        "listedRows": 60
+      }
+    },
+    {
+      "name": "seeded response link BlueOak Digital Solutions 2026-11",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "language": "en"
+      }
+    },
+    {
+      "name": "period loads BlueOak Digital Solutions 2026-12",
+      "passed": true,
+      "details": 200
+    },
+    {
+      "name": "populated modules BlueOak Digital Solutions 2026-12",
+      "passed": true,
+      "details": {
+        "invoices": 32,
+        "bank": 60,
+        "documents": 4,
+        "salesSources": 30,
+        "exceptions": 8,
+        "queries": 2
+      }
+    },
+    {
+      "name": "sales hand-check BlueOak Digital Solutions 2026-12",
+      "passed": true,
+      "details": {
+        "taxablePaise": 26250000,
+        "igstPaise": 567000,
+        "cgstPaise": 648000,
+        "sgstPaise": 648000
+      }
+    },
+    {
+      "name": "private CSV BlueOak Digital Solutions 2026-12 bank",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 60,
+        "listedRows": 60
+      }
+    },
+    {
+      "name": "private CSV BlueOak Digital Solutions 2026-12 gstr2b",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 28,
+        "listedRows": 28
+      }
+    },
+    {
+      "name": "private CSV BlueOak Digital Solutions 2026-12 purchases",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 30,
+        "listedRows": 30
+      }
+    },
+    {
+      "name": "private CSV BlueOak Digital Solutions 2026-12 sales",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "csvRows": 30,
+        "listedRows": 30
+      }
+    },
+    {
+      "name": "seeded response link BlueOak Digital Solutions 2026-12",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "language": "en"
+      }
+    },
+    {
+      "name": "cross-firm sample period denied",
+      "passed": true,
+      "details": 404
+    },
+    {
+      "name": "admin simulated jobs and message bodies",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "jobExamples": 6,
+        "outbox": 100
+      }
+    },
+    {
+      "name": "firm user cannot see admin outbox",
+      "passed": true,
+      "details": 403
+    }
+  ]
+}

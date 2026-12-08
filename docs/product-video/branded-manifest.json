@@ -1,0 +1,40 @@
+{
+  "watermark": "mydesignnexus",
+  "credit": "Designed and developed by https://www.mydesignnexus.in/",
+  "source": {
+    "filename": "Lekka-Close-Product-Walkthrough.mp4",
+    "sha256": "263836c8bee99ae30b6b0aa10b925cd0df95b854f234619a724969bd45161653",
+    "privacyRedacted": true
+  },
+  "durationSeconds": 141.72,
+  "width": 1440,
+  "height": 810,
+  "fps": "30/1",
+  "frameCount": 4250,
+  "chapterCount": 11,
+  "chapterTimingUnchanged": true,
+  "streamsPreserved": {
+    "audio": {
+      "sha256": "b9426de3201dc154bea4a0fef24b624b1fee8bb836283144597f6b0aa1daec99",
+      "unchanged": true
+    },
+    "captions": {
+      "sha256": "ce31b01bce905ea615dcee1de73b6b27922cd475837e18e5558290460d814ea8",
+      "unchanged": true
+    }
+  },
+  "fullDecode": "passed",
+  "position": "top-centre header whitespace, y=8, 20px local Noto Sans",
+  "files": [
+    {
+      "filename": "Lekka-Close-Product-Walkthrough-mydesignnexus.mp4",
+      "bytes": 5838088,
+      "sha256": "706539e5fdffbed5fab607d0448bafc786413824388f603ce1c9f099fefef330"
+    },
+    {
+      "filename": "Lekka-Close-Product-Walkthrough-mydesignnexus-poster.webp",
+      "bytes": 66558,
+      "sha256": "2f2870512ee959944bf4af016c41d75218ee4641c52c5c95e3af8da9674294ae"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "checks": [
+    {
+      "name": "Video is the first section immediately after hero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Native controls, inline play, no autoplay and no eager media preload",
+      "passed": true,
+      "detail": {
+        "paused": true,
+        "preload": "none",
+        "autoplay": false,
+        "controls": true,
+        "playsInline": true,
+        "src": "/manus-storage/public/Lekka-Close-Product-Walkthrough_5237234a.mp4",
+        "poster": "/manus-storage/public/Lekka-Close-Product-Walkthrough-poster_a0600725.webp",
+        "state": 0
+      }
+    },
+    {
+      "name": "Real video and poster use managed project storage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All eleven chapter controls present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Managed real-frame poster loads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "First-use chapter click loads, seeks and plays the actual MP4",
+      "passed": true,
+      "detail": {
+        "duration": 141.72,
+        "time": 44.299965,
+        "paused": false,
+        "width": 1440,
+        "height": 810,
+        "muted": false,
+        "error": null
+      }
+    },
+    {
+      "name": "Decoded video is 1440\u00d7810, approximately 2 minutes 22 seconds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "English captions are loaded and enabled",
+      "passed": true,
+      "detail": [
+        {
+          "kind": "captions",
+          "language": "en",
+          "mode": "showing",
+          "cues": 44
+        },
+        {
+          "kind": "chapters",
+          "language": "en",
+          "mode": "disabled",
+          "cues": 0
+        }
+      ]
+    },
+    {
+      "name": "Native video responds to keyboard play",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Native video enters and exits fullscreen",
+      "passed": true,
+      "detail": {
+        "entered": true,
+        "exited": true
+      }
+    },
+    {
+      "name": "Managed media supports byte-range requests for seeking",
+      "passed": true,
+      "detail": {
+        "status": 206,
+        "contentType": "video/mp4",
+        "range": "bytes 0-1023/8605565"
+      }
+    },
+    {
+      "name": "Media is served as video/mp4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Initial range body has exactly 1024 bytes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Late chapter seeking works",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Video decodes cleanly through the end",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Full transcript is available without playing media",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Video section has zero serious/critical axe findings",
+      "passed": false,
+      "detail": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name"
+        }
+      ]
+    }
+  ],
+  "passed": 16,
+  "failed": 1
+}

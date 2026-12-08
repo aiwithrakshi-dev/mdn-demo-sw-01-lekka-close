@@ -1,0 +1,145 @@
+{
+  "target": "local application origin",
+  "results": [
+    {
+      "check": "login admin@lekka.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "role": "admin"
+      }
+    },
+    {
+      "check": "admin has no firm workspace",
+      "passed": true,
+      "detail": 403
+    },
+    {
+      "check": "login partner@sahyadri.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "role": "partner"
+      }
+    },
+    {
+      "check": "workspace partner@sahyadri.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "clients": 32
+      }
+    },
+    {
+      "check": "login manager@sahyadri.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "role": "manager"
+      }
+    },
+    {
+      "check": "workspace manager@sahyadri.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "clients": 32
+      }
+    },
+    {
+      "check": "login associate@sahyadri.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "role": "associate"
+      }
+    },
+    {
+      "check": "workspace associate@sahyadri.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "clients": 8
+      }
+    },
+    {
+      "check": "login partner@kaveriledger.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "role": "partner"
+      }
+    },
+    {
+      "check": "workspace partner@kaveriledger.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "clients": 18
+      }
+    },
+    {
+      "check": "login owner@annapoorna.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "role": "client"
+      }
+    },
+    {
+      "check": "workspace owner@annapoorna.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "clients": 1
+      }
+    },
+    {
+      "check": "login owner@hoysalasilks.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "role": "client"
+      }
+    },
+    {
+      "check": "workspace owner@hoysalasilks.demo",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "clients": 1
+      }
+    },
+    {
+      "check": "cross-firm period denied",
+      "passed": true,
+      "detail": 404
+    },
+    {
+      "check": "cross-client portal period denied",
+      "passed": true,
+      "detail": 404
+    },
+    {
+      "check": "portal reconciliation mutation denied",
+      "passed": true,
+      "detail": 403
+    },
+    {
+      "check": "readiness",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "status": "ready"
+      }
+    },
+    {
+      "check": "route manifest",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "routes": 31
+      }
+    }
+  ]
+}

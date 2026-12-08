@@ -1,0 +1,306 @@
+/* Project credit: Designed and developed by https://www.mydesignnexus.in/ | mydesignnexus */
+.product-walkthrough {
+  background: var(--surface);
+  scroll-margin-top: var(--s6);
+}
+
+.product-walkthrough-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s8);
+  margin-bottom: var(--s8);
+}
+
+.product-walkthrough-heading h2 {
+  max-width: 40rem;
+  margin: var(--s3) 0 var(--s3);
+  font-size: clamp(var(--text-h1), 3.4vw, 2.625rem);
+  line-height: 1.18;
+  letter-spacing: -.025em;
+}
+
+.product-walkthrough-heading p {
+  max-width: 43rem;
+  margin: 0;
+  font-size: var(--text-body);
+  line-height: 1.65;
+}
+
+.product-walkthrough-duration {
+  flex: 0 0 auto;
+  padding: var(--s2) var(--s3);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r-sm);
+  color: var(--ink-2);
+  background: var(--paper);
+  font-size: var(--text-label);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.product-walkthrough-card {
+  overflow: hidden;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow-1);
+}
+
+.product-walkthrough-media {
+  position: relative;
+  background: var(--ink);
+}
+
+.product-walkthrough-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--ink);
+  object-fit: contain;
+}
+
+.product-walkthrough-error {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: safe center;
+  justify-items: center;
+  gap: var(--s2);
+  padding: var(--s6);
+  overflow-y: auto;
+  color: var(--ink);
+  background: var(--surface);
+  text-align: center;
+}
+
+.product-walkthrough-error strong {
+  font-size: var(--text-body);
+}
+
+.product-walkthrough-error span {
+  max-width: 27rem;
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.product-walkthrough-error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s2);
+  margin-top: var(--s2);
+}
+
+.product-walkthrough-error-actions .public-button {
+  min-height: calc(var(--s10) + var(--s1));
+  padding-inline: var(--s3);
+  font-size: var(--text-sm);
+}
+
+.product-walkthrough-controls {
+  padding: var(--s5);
+  border-top: 1px solid var(--rule-strong);
+  background: var(--surface);
+}
+
+.product-walkthrough-controls-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-bottom: var(--s3);
+}
+
+.product-walkthrough-controls-label {
+  color: var(--ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.product-walkthrough-controls-hint {
+  color: var(--ink-2);
+  font-size: var(--text-label);
+}
+
+.product-walkthrough-chapters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s2);
+}
+
+.product-walkthrough-chapters button {
+  display: flex;
+  min-height: calc(var(--s10) + var(--s1));
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--s1);
+  padding: var(--s2) var(--s3);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-sm);
+  color: var(--ink-2);
+  background: var(--paper);
+  font-size: var(--text-label);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .16s ease, background-color .16s ease, color .16s ease;
+}
+
+.product-walkthrough-chapters button:hover,
+.product-walkthrough-chapters button.is-active {
+  border-color: var(--primary);
+  color: var(--ink);
+  background: var(--surface-2);
+}
+
+.product-walkthrough-chapters button.is-active {
+  box-shadow: inset 3px 0 0 var(--primary);
+}
+
+.product-walkthrough-chapters button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.product-walkthrough-chapters button span {
+  display: block;
+  width: 100%;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.product-walkthrough-chapters button small {
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-variant-numeric: tabular-nums;
+}
+
+.product-walkthrough-disclaimer {
+  margin: var(--s5) 0 0;
+  padding: var(--s3) var(--s4);
+  border-left: 2px solid var(--brass);
+  color: var(--ink) !important;
+  background: var(--surface-2);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.product-walkthrough-footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s6);
+  margin-top: var(--s6);
+  padding-top: var(--s5);
+  border-top: 1px solid var(--rule);
+}
+
+.product-walkthrough-transcript {
+  max-width: 43rem;
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+}
+
+.product-walkthrough-transcript summary {
+  min-height: calc(var(--s10) + var(--s1));
+  padding-block: var(--s3);
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.product-walkthrough-transcript p {
+  margin: var(--s3) 0 0;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+.product-walkthrough-links {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--s4);
+}
+
+.product-walkthrough-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: calc(var(--s10) + var(--s1));
+  gap: var(--s2);
+  color: var(--primary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.product-walkthrough-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+@media (max-width: 48rem) {
+  .product-walkthrough-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--s4);
+  }
+
+  .product-walkthrough-chapters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .product-walkthrough-footer {
+    flex-direction: column;
+  }
+
+  .product-walkthrough-links {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 34rem) {
+  .product-walkthrough-controls {
+    padding: var(--s4);
+  }
+
+  .product-walkthrough-controls-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--s1);
+  }
+
+  .product-walkthrough-chapters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .product-walkthrough-chapters button {
+    min-height: calc(var(--s10) + var(--s1));
+    padding-inline: var(--s2);
+  }
+
+  .product-walkthrough-error {
+    padding: var(--s4);
+  }
+
+  .product-walkthrough-media:has(.product-walkthrough-error) {
+    min-height: calc(var(--s20) * 3);
+  }
+
+  .product-walkthrough-error-actions {
+    align-items: stretch;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .product-walkthrough-error-actions .public-button {
+    width: 100%;
+    min-height: calc(var(--s10) + var(--s1));
+  }
+}

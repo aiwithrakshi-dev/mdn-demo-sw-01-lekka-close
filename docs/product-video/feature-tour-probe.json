@@ -1,0 +1,558 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 1440,
+      "height": 810,
+      "coded_width": 1440,
+      "coded_height": 816,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 32,
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 4,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 6168064,
+      "duration": "401.566667",
+      "bit_rate": "277023",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "12047",
+      "nb_read_frames": "12047",
+      "extradata_size": 47,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc60.31.102 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "96000",
+      "channels": 1,
+      "channel_layout": "mono",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/96000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 38217888,
+      "duration": "398.103000",
+      "bit_rate": "123837",
+      "nb_frames": "37376",
+      "nb_read_frames": "37375",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    },
+    {
+      "index": 2,
+      "codec_name": "mov_text",
+      "codec_long_name": "MOV text",
+      "codec_type": "subtitle",
+      "codec_tag_string": "tx3g",
+      "codec_tag": "0x67337874",
+      "id": "0x3",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/1000000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 398147000,
+      "duration": "398.147000",
+      "bit_rate": "131",
+      "nb_frames": "253",
+      "nb_read_frames": "126",
+      "extradata_size": 68,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "eng",
+        "handler_name": "SubtitleHandler"
+      }
+    },
+    {
+      "index": 3,
+      "codec_name": "bin_data",
+      "codec_long_name": "binary data",
+      "codec_type": "data",
+      "codec_tag_string": "text",
+      "codec_tag": "0x74786574",
+      "id": "0x4",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/1000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 401567,
+      "duration": "401.567000",
+      "bit_rate": "22",
+      "nb_frames": "30",
+      "extradata_size": 63,
+      "disposition": {
+        "default": 0,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "eng",
+        "handler_name": "SubtitleHandler"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/1000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 15267,
+      "end_time": "15.267000",
+      "tags": {
+        "title": "Welcome and demo boundaries"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/1000",
+      "start": 15267,
+      "start_time": "15.267000",
+      "end": 28133,
+      "end_time": "28.133000",
+      "tags": {
+        "title": "Demo sign-in and roles"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/1000",
+      "start": 28133,
+      "start_time": "28.133000",
+      "end": 39633,
+      "end_time": "39.633000",
+      "tags": {
+        "title": "New firm setup"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/1000",
+      "start": 39633,
+      "start_time": "39.633000",
+      "end": 51800,
+      "end_time": "51.800000",
+      "tags": {
+        "title": "Password recovery"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/1000",
+      "start": 51800,
+      "start_time": "51.800000",
+      "end": 65067,
+      "end_time": "65.067000",
+      "tags": {
+        "title": "Practice dashboard and period"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/1000",
+      "start": 65067,
+      "start_time": "65.067000",
+      "end": 76933,
+      "end_time": "76.933000",
+      "tags": {
+        "title": "Search the client portfolio"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/1000",
+      "start": 76933,
+      "start_time": "76.933000",
+      "end": 88500,
+      "end_time": "88.500000",
+      "tags": {
+        "title": "Client details and periods"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/1000",
+      "start": 88500,
+      "start_time": "88.500000",
+      "end": 101767,
+      "end_time": "101.767000",
+      "tags": {
+        "title": "Checklist and review stages"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/1000",
+      "start": 101767,
+      "start_time": "101.767000",
+      "end": 113300,
+      "end_time": "113.300000",
+      "tags": {
+        "title": "Period source documents"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/1000",
+      "start": 113300,
+      "start_time": "113.300000",
+      "end": 126900,
+      "end_time": "126.900000",
+      "tags": {
+        "title": "Import controls and sample files"
+      }
+    },
+    {
+      "id": 10,
+      "time_base": "1/1000",
+      "start": 126900,
+      "start_time": "126.900000",
+      "end": 144867,
+      "end_time": "144.867000",
+      "tags": {
+        "title": "Purchase matching, filters and selection"
+      }
+    },
+    {
+      "id": 11,
+      "time_base": "1/1000",
+      "start": 144867,
+      "start_time": "144.867000",
+      "end": 159333,
+      "end_time": "159.333000",
+      "tags": {
+        "title": "Bank review and unexplained entries"
+      }
+    },
+    {
+      "id": 12,
+      "time_base": "1/1000",
+      "start": 159333,
+      "start_time": "159.333000",
+      "end": 172533,
+      "end_time": "172.533000",
+      "tags": {
+        "title": "Bank categorisation rules"
+      }
+    },
+    {
+      "id": 13,
+      "time_base": "1/1000",
+      "start": 172533,
+      "start_time": "172.533000",
+      "end": 186333,
+      "end_time": "186.333000",
+      "tags": {
+        "title": "Sales summaries"
+      }
+    },
+    {
+      "id": 14,
+      "time_base": "1/1000",
+      "start": 186333,
+      "start_time": "186.333000",
+      "end": 199633,
+      "end_time": "199.633000",
+      "tags": {
+        "title": "Draft worksheet and source trace"
+      }
+    },
+    {
+      "id": 15,
+      "time_base": "1/1000",
+      "start": 199633,
+      "start_time": "199.633000",
+      "end": 213467,
+      "end_time": "213.467000",
+      "tags": {
+        "title": "Exception review"
+      }
+    },
+    {
+      "id": 16,
+      "time_base": "1/1000",
+      "start": 213467,
+      "start_time": "213.467000",
+      "end": 227100,
+      "end_time": "227.100000",
+      "tags": {
+        "title": "Multilingual client-query drafts"
+      }
+    },
+    {
+      "id": 17,
+      "time_base": "1/1000",
+      "start": 227100,
+      "start_time": "227.100000",
+      "end": 239600,
+      "end_time": "239.600000",
+      "tags": {
+        "title": "Separate client portal"
+      }
+    },
+    {
+      "id": 18,
+      "time_base": "1/1000",
+      "start": 239600,
+      "start_time": "239.600000",
+      "end": 251867,
+      "end_time": "251.867000",
+      "tags": {
+        "title": "Client requests"
+      }
+    },
+    {
+      "id": 19,
+      "time_base": "1/1000",
+      "start": 251867,
+      "start_time": "251.867000",
+      "end": 262567,
+      "end_time": "262.567000",
+      "tags": {
+        "title": "Client document sharing"
+      }
+    },
+    {
+      "id": 20,
+      "time_base": "1/1000",
+      "start": 262567,
+      "start_time": "262.567000",
+      "end": 274733,
+      "end_time": "274.733000",
+      "tags": {
+        "title": "Compliance calendar"
+      }
+    },
+    {
+      "id": 21,
+      "time_base": "1/1000",
+      "start": 274733,
+      "start_time": "274.733000",
+      "end": 287933,
+      "end_time": "287.933000",
+      "tags": {
+        "title": "Practice reports"
+      }
+    },
+    {
+      "id": 22,
+      "time_base": "1/1000",
+      "start": 287933,
+      "start_time": "287.933000",
+      "end": 301633,
+      "end_time": "301.633000",
+      "tags": {
+        "title": "Activity and audit history"
+      }
+    },
+    {
+      "id": 23,
+      "time_base": "1/1000",
+      "start": 301633,
+      "start_time": "301.633000",
+      "end": 312600,
+      "end_time": "312.600000",
+      "tags": {
+        "title": "Firm settings"
+      }
+    },
+    {
+      "id": 24,
+      "time_base": "1/1000",
+      "start": 312600,
+      "start_time": "312.600000",
+      "end": 328433,
+      "end_time": "328.433000",
+      "tags": {
+        "title": "Compliance defaults"
+      }
+    },
+    {
+      "id": 25,
+      "time_base": "1/1000",
+      "start": 328433,
+      "start_time": "328.433000",
+      "end": 342933,
+      "end_time": "342.933000",
+      "tags": {
+        "title": "Team and permissions"
+      }
+    },
+    {
+      "id": 26,
+      "time_base": "1/1000",
+      "start": 342933,
+      "start_time": "342.933000",
+      "end": 356967,
+      "end_time": "356.967000",
+      "tags": {
+        "title": "Account and workspace safeguards"
+      }
+    },
+    {
+      "id": 27,
+      "time_base": "1/1000",
+      "start": 356967,
+      "start_time": "356.967000",
+      "end": 370000,
+      "end_time": "370.000000",
+      "tags": {
+        "title": "Design system and themes"
+      }
+    },
+    {
+      "id": 28,
+      "time_base": "1/1000",
+      "start": 370000,
+      "start_time": "370.000000",
+      "end": 383067,
+      "end_time": "383.067000",
+      "tags": {
+        "title": "Platform administration"
+      }
+    },
+    {
+      "id": 29,
+      "time_base": "1/1000",
+      "start": 383067,
+      "start_time": "383.067000",
+      "end": 401567,
+      "end_time": "401.567000",
+      "tags": {
+        "title": "mydesignnexus and WhatsApp contact"
+      }
+    }
+  ],
+  "format": {
+    "filename": "/home/ubuntu/deliverables/Lekka-Close-Complete-Feature-Tour-mydesignnexus.mp4",
+    "nb_streams": 4,
+    "nb_programs": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "401.567000",
+    "size": "20511585",
+    "bit_rate": "408630",
+    "probe_score": 100,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "title": " Lekka Close \u2014 Complete Feature Tour",
+      "artist": "mydesignnexus",
+      "encoder": "Lavf60.16.100",
+      "comment": "Genuine narrated feature tour using captured Lekka Close screens and fictional demo records."
+    }
+  }
+}

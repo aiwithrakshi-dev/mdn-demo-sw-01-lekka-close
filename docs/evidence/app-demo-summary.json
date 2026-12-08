@@ -1,0 +1,29 @@
+{
+  "version": "app-demo-v1",
+  "months": [
+    "2026-11",
+    "2026-12"
+  ],
+  "eligibleClientPeriods": 96,
+  "added": {
+    "lc_rows": 12828,
+    "lc_documents": 384,
+    "lc_exceptions": 768,
+    "lc_queries": 192,
+    "lc_rules": 56,
+    "lc_activity": 102,
+    "lc_outbox": 192
+  },
+  "lockedPeriodsUnchanged": 254,
+  "expandedRowsInLockedPeriods": 0,
+  "fixturePerPeriod": {
+    "rawReconSources": 58,
+    "visibleInvoices": 32,
+    "bank": 60,
+    "sales": 30,
+    "documents": 4,
+    "exceptions": 8,
+    "queries": 2
+  },
+  "totalNewDatabaseRecords": 14522
+}
